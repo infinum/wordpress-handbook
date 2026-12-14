@@ -63,7 +63,7 @@ For more information on the WSL installation you can check the [following link](
 
 Windows has the new Windows Terminal app that you can download from the [Windows Store](https://apps.microsoft.com/store/detail/9N0DX20HK701). Once WSL is installed, it should show up in the Terminal app.
 
-Once you've set up the terminal, follow the [Git Setup](./Git Setup.md) chapter, to set Git up on your system.
+Once you've set up the terminal, follow the [Git Setup](/wordpress/development-environment-setup/git-setup) chapter, to set Git up on your system.
 
 ### PHP
 
